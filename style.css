@@ -1,0 +1,237 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+:root {
+  --white: #ffffff;
+  --blue: #0f004c;
+  --light-bg: #e0ffff;
+  --btn-color: #2e2eff;
+  --text-color: #0e3386;
+}
+
+/* ===== HEADER ===== */
+.header {
+  background-color: var(--blue);
+}
+
+.nav_bar {
+  max-width: 1200px;
+  margin: auto;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.logo_name {
+  color: var(--white);
+  font-size: 26px;
+}
+
+.nav_links {
+  display: flex;
+  list-style: none;
+}
+
+.nav_links li a {
+  text-decoration: none;
+  color: var(--white);
+  font-size: 17px;
+  margin-left: 30px;
+  transition: color 0.3s;
+}
+
+.nav_links li a:hover {
+  color: #e6e6ff;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  padding: 80px 0;
+}
+
+.hero_container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.hero_left {
+  max-width: 550px;
+}
+
+.hero_left h2 {
+  color: var(--text-color);
+  font-weight: 500;
+}
+
+.hero_left h1 {
+  font-size: 38px;
+  color: var(--text-color);
+  margin: 10px 0;
+}
+
+.hero_left p {
+  margin-top: 20px;
+  line-height: 1.6;
+}
+
+.hero_buttons {
+  margin-top: 35px;
+}
+
+.btn {
+  padding: 12px 26px;
+  border-radius: 7px;
+  font-size: 16px;
+  text-decoration: none;
+  display: inline-block;
+  transition: transform 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+}
+
+.btn_primary {
+  background-color: var(--btn-color);
+  color: var(--white);
+  border: 2px solid var(--btn-color);
+}
+
+.btn_outline {
+  margin-left: 15px;
+  border: 2px solid var(--btn-color);
+  color: var(--btn-color);
+}
+
+/* ===== HERO IMAGE ===== */
+.hero_right img {
+  width: 340px;
+}
+
+/* Skills Section */
+
+.skills {
+  display: flex;
+  justify-content: center;
+  color: var(--btn-color);
+  font-size: 24px;
+}
+
+.para {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  font-size: 22px;
+}
+
+.card-container {
+  display: inline-block;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding: 40px;
+  border-radius: 25px;
+  max-width: 1000px;
+  margin: 50px auto;
+}
+
+.card-container h3 {
+  text-align: center;
+  color: #303030;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.card-container .card {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.40);
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.card-container .card:hover {
+  transform: translateY(-4px);
+}
+
+
+/* contact section */
+
+.contact {
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 60px;
+}
+
+.contact h2 {
+  font-size: 30px;
+  color: var(--btn-color);
+  margin-bottom: 20px;
+}
+
+.contact p {
+  color: black;
+  font-size: 16px;
+}
+
+.contact_sec {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.email_me {
+  margin-top: 20px;
+}
+
+.email_me button {
+  padding: 10px 30px;
+  border-radius: 10px;
+  background-color: var(--btn-color);
+  color: var(--light-bg);
+  font-size: 16px;
+  font-weight: 400;
+  transition: 0.3s ease-in-out;
+}
+
+.email_me button:hover {
+  transform: translateY(-4px);
+}
+
+/* Footer section */
+
+
+footer {
+  margin-top: 50px;
+  background-color: var(--blue);
+  height: 200px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Footer p {
+  margin-bottom: 20px;
+}
+
+
+.Footer {
+  color: white;
+  text-align: center;
+}
